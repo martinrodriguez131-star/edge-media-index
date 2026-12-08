@@ -49,7 +49,7 @@ Esta información se usa para servir anuncios, medir su rendimiento, prevenir fr
 
 ## 5. Datos que no recopilamos
 
-No recopilamos ni vendemos tu nombre, correo, teléfono, contactos, fotos, micrófono, cámara, ubicación precisa ni datos de pago. La app solo usa los permisos de **Internet** (descargar la lista de películas y mostrar anuncios) y **vibración** (efectos de la bomba).
+No recopilamos ni vendemos tu nombre, correo, teléfono, contactos, fotos, micrófono, cámara, ubicación precisa ni datos de pago. La app solo usa los permisos de **Internet** (descargar la lista de películas y mostrar anuncios) y **vibración** (avisos de fin de tiempo).
 
 ## 6. Menores de edad
 
